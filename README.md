@@ -14,7 +14,7 @@ Get the latest installer from the **[Releases](../../releases/latest)** page, or
 use these permanent links (they always point at the newest version):
 
 - **Windows** — [FilamentGeniusLink-win-amd64.zip](../../releases/latest/download/FilamentGeniusLink-win-amd64.zip)
-- **macOS** — [Filament Genius Link.dmg](../../releases/latest/download/Filament%20Genius%20Link.dmg)
+- **macOS** — [FilamentGeniusLink-macos.dmg](../../releases/latest/download/FilamentGeniusLink-macos.dmg)
 - **Checksums** — [SHA256SUMS](../../releases/latest/download/SHA256SUMS)
 
 ## Install
